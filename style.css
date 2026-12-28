@@ -14,3 +14,7 @@ a { color: var(--key); text-underline-offset: 3px; }
 nav { display:flex; gap:16px; flex-wrap:wrap; margin-bottom: 28px; font-weight:600; }
 hr { border:0; border-top:1px solid var(--line); margin:40px 0 24px; }
 footer { color: var(--sub); font-size: 14px; }
+
+.store { display: inline-flex; align-items: center; gap: 8px; padding: 13px 22px; border-radius: 14px; font-weight: 700; text-decoration: none; background: var(--key); color: var(--ink); }
+.shots { display: flex; gap: 14px; overflow-x: auto; margin: 24px 0; padding-bottom: 6px; }
+.shots img { width: 200px; height: auto; border-radius: 22px; flex: none; }
